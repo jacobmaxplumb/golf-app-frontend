@@ -1,0 +1,717 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "john@example.com",
+      "password": "password123",
+      "name": "John Doe",
+      "createdAt": "2024-01-15T10:30:00Z"
+    },
+    {
+      "id": "2",
+      "email": "jane@example.com",
+      "password": "password123",
+      "name": "Jane Smith",
+      "createdAt": "2024-01-20T14:45:00Z"
+    }
+  ],
+  "golfCourses": [
+    {
+      "id": "1",
+      "name": "Pebble Beach Golf Links",
+      "location": {
+        "latitude": 36.5681,
+        "longitude": -121.9507,
+        "address": "1700 17-Mile Drive, Pebble Beach, CA 93953"
+      },
+      "par": 72,
+      "holes": [
+        {
+          "holeNumber": 1,
+          "par": 4,
+          "yardage": 380,
+          "handicap": 15,
+          "description": "Opening hole with ocean views"
+        },
+        {
+          "holeNumber": 2,
+          "par": 4,
+          "yardage": 516,
+          "handicap": 1,
+          "description": "Long par 4 with strategic bunkering"
+        },
+        {
+          "holeNumber": 3,
+          "par": 4,
+          "yardage": 404,
+          "handicap": 7,
+          "description": "Dogleg left with elevated green"
+        },
+        {
+          "holeNumber": 4,
+          "par": 4,
+          "yardage": 331,
+          "handicap": 13,
+          "description": "Short par 4 with risk/reward options"
+        },
+        {
+          "holeNumber": 5,
+          "par": 3,
+          "yardage": 195,
+          "handicap": 11,
+          "description": "Scenic par 3 over water"
+        },
+        {
+          "holeNumber": 6,
+          "par": 5,
+          "yardage": 523,
+          "handicap": 3,
+          "description": "Reachable par 5 with ocean backdrop"
+        },
+        {
+          "holeNumber": 7,
+          "par": 3,
+          "yardage": 109,
+          "handicap": 17,
+          "description": "Famous short par 3"
+        },
+        {
+          "holeNumber": 8,
+          "par": 4,
+          "yardage": 428,
+          "handicap": 5,
+          "description": "Challenging par 4 with ocean views"
+        },
+        {
+          "holeNumber": 9,
+          "par": 4,
+          "yardage": 462,
+          "handicap": 9,
+          "description": "Long par 4 finishing the front nine"
+        },
+        {
+          "holeNumber": 10,
+          "par": 4,
+          "yardage": 446,
+          "handicap": 6,
+          "description": "Strong par 4 to start the back nine"
+        },
+        {
+          "holeNumber": 11,
+          "par": 4,
+          "yardage": 390,
+          "handicap": 14,
+          "description": "Strategic par 4 with multiple options"
+        },
+        {
+          "holeNumber": 12,
+          "par": 3,
+          "yardage": 202,
+          "handicap": 8,
+          "description": "Challenging par 3 over water"
+        },
+        {
+          "holeNumber": 13,
+          "par": 4,
+          "yardage": 403,
+          "handicap": 12,
+          "description": "Dogleg right with ocean views"
+        },
+        {
+          "holeNumber": 14,
+          "par": 5,
+          "yardage": 580,
+          "handicap": 2,
+          "description": "Long par 5 with strategic bunkering"
+        },
+        {
+          "holeNumber": 15,
+          "par": 4,
+          "yardage": 396,
+          "handicap": 10,
+          "description": "Risk/reward par 4"
+        },
+        {
+          "holeNumber": 16,
+          "par": 4,
+          "yardage": 403,
+          "handicap": 4,
+          "description": "Challenging par 4 with ocean backdrop"
+        },
+        {
+          "holeNumber": 17,
+          "par": 3,
+          "yardage": 178,
+          "handicap": 16,
+          "description": "Iconic par 3 with ocean views"
+        },
+        {
+          "holeNumber": 18,
+          "par": 5,
+          "yardage": 548,
+          "handicap": 18,
+          "description": "Famous finishing hole along the ocean"
+        }
+      ],
+      "rating": 4.8,
+      "price": 575
+    },
+    {
+      "id": "2",
+      "name": "Augusta National Golf Club",
+      "location": {
+        "latitude": 33.503,
+        "longitude": -82.0199,
+        "address": "2604 Washington Rd, Augusta, GA 30904"
+      },
+      "par": 72,
+      "holes": [
+        {
+          "holeNumber": 1,
+          "par": 4,
+          "yardage": 445,
+          "handicap": 15,
+          "description": "Tea Olive - Opening hole with elevated tee"
+        },
+        {
+          "holeNumber": 2,
+          "par": 5,
+          "yardage": 575,
+          "handicap": 1,
+          "description": "Pink Dogwood - Reachable par 5"
+        },
+        {
+          "holeNumber": 3,
+          "par": 4,
+          "yardage": 350,
+          "handicap": 7,
+          "description": "Flowering Peach - Short par 4"
+        },
+        {
+          "holeNumber": 4,
+          "par": 3,
+          "yardage": 240,
+          "handicap": 13,
+          "description": "Flowering Crab Apple - Long par 3"
+        },
+        {
+          "holeNumber": 5,
+          "par": 4,
+          "yardage": 495,
+          "handicap": 11,
+          "description": "Magnolia - Challenging par 4"
+        },
+        {
+          "holeNumber": 6,
+          "par": 3,
+          "yardage": 180,
+          "handicap": 3,
+          "description": "Juniper - Elevated green"
+        },
+        {
+          "holeNumber": 7,
+          "par": 4,
+          "yardage": 450,
+          "handicap": 17,
+          "description": "Pampas - Strategic par 4"
+        },
+        {
+          "holeNumber": 8,
+          "par": 5,
+          "yardage": 570,
+          "handicap": 5,
+          "description": "Yellow Jasmine - Long par 5"
+        },
+        {
+          "holeNumber": 9,
+          "par": 4,
+          "yardage": 460,
+          "handicap": 9,
+          "description": "Carolina Cherry - Elevated green"
+        },
+        {
+          "holeNumber": 10,
+          "par": 4,
+          "yardage": 495,
+          "handicap": 6,
+          "description": "Camellia - Downhill par 4"
+        },
+        {
+          "holeNumber": 11,
+          "par": 4,
+          "yardage": 505,
+          "handicap": 14,
+          "description": "White Dogwood - Amen Corner begins"
+        },
+        {
+          "holeNumber": 12,
+          "par": 3,
+          "yardage": 155,
+          "handicap": 8,
+          "description": "Golden Bell - Famous par 3"
+        },
+        {
+          "holeNumber": 13,
+          "par": 5,
+          "yardage": 510,
+          "handicap": 12,
+          "description": "Azalea - Risk/reward par 5"
+        },
+        {
+          "holeNumber": 14,
+          "par": 4,
+          "yardage": 440,
+          "handicap": 2,
+          "description": "Chinese Fir - No bunkers"
+        },
+        {
+          "holeNumber": 15,
+          "par": 5,
+          "yardage": 550,
+          "handicap": 10,
+          "description": "Firethorn - Reachable par 5"
+        },
+        {
+          "holeNumber": 16,
+          "par": 3,
+          "yardage": 170,
+          "handicap": 4,
+          "description": "Redbud - Over water"
+        },
+        {
+          "holeNumber": 17,
+          "par": 4,
+          "yardage": 440,
+          "handicap": 16,
+          "description": "Nandina - Eisenhower Tree hole"
+        },
+        {
+          "holeNumber": 18,
+          "par": 4,
+          "yardage": 465,
+          "handicap": 18,
+          "description": "Holly - Famous finishing hole"
+        }
+      ],
+      "rating": 4.9,
+      "price": 0
+    },
+    {
+      "id": "3",
+      "name": "St. Andrews Old Course",
+      "location": {
+        "latitude": 56.3398,
+        "longitude": -2.8007,
+        "address": "St Andrews KY16 9XL, United Kingdom"
+      },
+      "par": 72,
+      "holes": [
+        {
+          "holeNumber": 1,
+          "par": 4,
+          "yardage": 376,
+          "handicap": 15,
+          "description": "Burn - Opening hole with burn crossing"
+        },
+        {
+          "holeNumber": 2,
+          "par": 4,
+          "yardage": 453,
+          "handicap": 1,
+          "description": "Dyke - Long par 4 with dyke"
+        },
+        {
+          "holeNumber": 3,
+          "par": 4,
+          "yardage": 397,
+          "handicap": 7,
+          "description": "Cartgate - Strategic par 4"
+        },
+        {
+          "holeNumber": 4,
+          "par": 4,
+          "yardage": 480,
+          "handicap": 13,
+          "description": "Ginger Beer - Long par 4"
+        },
+        {
+          "holeNumber": 5,
+          "par": 5,
+          "yardage": 568,
+          "handicap": 11,
+          "description": "Hole O'Cross - Reachable par 5"
+        },
+        {
+          "holeNumber": 6,
+          "par": 4,
+          "yardage": 412,
+          "handicap": 3,
+          "description": "Heathery - Heather-lined fairway"
+        },
+        {
+          "holeNumber": 7,
+          "par": 4,
+          "yardage": 371,
+          "handicap": 17,
+          "description": "High - Elevated green"
+        },
+        {
+          "holeNumber": 8,
+          "par": 3,
+          "yardage": 175,
+          "handicap": 5,
+          "description": "Short - Famous short par 3"
+        },
+        {
+          "holeNumber": 9,
+          "par": 4,
+          "yardage": 352,
+          "handicap": 9,
+          "description": "End - End of outward nine"
+        },
+        {
+          "holeNumber": 10,
+          "par": 4,
+          "yardage": 386,
+          "handicap": 6,
+          "description": "Bobby Jones - Named after Bobby Jones"
+        },
+        {
+          "holeNumber": 11,
+          "par": 3,
+          "yardage": 174,
+          "handicap": 14,
+          "description": "High - Elevated tee"
+        },
+        {
+          "holeNumber": 12,
+          "par": 4,
+          "yardage": 314,
+          "handicap": 8,
+          "description": "Heathery - Short par 4"
+        },
+        {
+          "holeNumber": 13,
+          "par": 4,
+          "yardage": 465,
+          "handicap": 12,
+          "description": "Hole O'Cross - Long par 4"
+        },
+        {
+          "holeNumber": 14,
+          "par": 5,
+          "yardage": 618,
+          "handicap": 2,
+          "description": "Long - Longest hole on course"
+        },
+        {
+          "holeNumber": 15,
+          "par": 4,
+          "yardage": 455,
+          "handicap": 10,
+          "description": "Cartgate - Strategic par 4"
+        },
+        {
+          "holeNumber": 16,
+          "par": 4,
+          "yardage": 423,
+          "handicap": 4,
+          "description": "Corner of the Dyke - Corner hole"
+        },
+        {
+          "holeNumber": 17,
+          "par": 4,
+          "yardage": 495,
+          "handicap": 16,
+          "description": "Road Hole - Famous road hole"
+        },
+        {
+          "holeNumber": 18,
+          "par": 4,
+          "yardage": 357,
+          "handicap": 18,
+          "description": "Tom Morris - Finishing hole"
+        }
+      ],
+      "rating": 4.7,
+      "price": 320
+    },
+    {
+      "id": "4",
+      "name": "TPC Sawgrass - Stadium Course",
+      "location": {
+        "latitude": 30.1944,
+        "longitude": -81.4019,
+        "address": "110 Championship Way, Ponte Vedra Beach, FL 32082"
+      },
+      "par": 72,
+      "holes": [
+        {
+          "holeNumber": 1,
+          "par": 4,
+          "yardage": 423,
+          "handicap": 15,
+          "description": "Opening hole with water hazard"
+        },
+        {
+          "holeNumber": 2,
+          "par": 5,
+          "yardage": 532,
+          "handicap": 1,
+          "description": "Reachable par 5 with strategic bunkering"
+        },
+        {
+          "holeNumber": 3,
+          "par": 3,
+          "yardage": 177,
+          "handicap": 7,
+          "description": "Short par 3 over water"
+        },
+        {
+          "holeNumber": 4,
+          "par": 4,
+          "yardage": 384,
+          "handicap": 13,
+          "description": "Dogleg left with water"
+        },
+        {
+          "holeNumber": 5,
+          "par": 4,
+          "yardage": 471,
+          "handicap": 11,
+          "description": "Long par 4 with water hazard"
+        },
+        {
+          "holeNumber": 6,
+          "par": 4,
+          "yardage": 393,
+          "handicap": 3,
+          "description": "Strategic par 4 with bunkers"
+        },
+        {
+          "holeNumber": 7,
+          "par": 4,
+          "yardage": 442,
+          "handicap": 17,
+          "description": "Challenging par 4 with water"
+        },
+        {
+          "holeNumber": 8,
+          "par": 3,
+          "yardage": 237,
+          "handicap": 5,
+          "description": "Long par 3 over water"
+        },
+        {
+          "holeNumber": 9,
+          "par": 4,
+          "yardage": 583,
+          "handicap": 9,
+          "description": "Long par 4 finishing front nine"
+        },
+        {
+          "holeNumber": 10,
+          "par": 4,
+          "yardage": 424,
+          "handicap": 6,
+          "description": "Strategic par 4 with water"
+        },
+        {
+          "holeNumber": 11,
+          "par": 5,
+          "yardage": 558,
+          "handicap": 14,
+          "description": "Risk/reward par 5"
+        },
+        {
+          "holeNumber": 12,
+          "par": 4,
+          "yardage": 358,
+          "handicap": 8,
+          "description": "Short par 4 with water"
+        },
+        {
+          "holeNumber": 13,
+          "par": 3,
+          "yardage": 181,
+          "handicap": 12,
+          "description": "Challenging par 3 over water"
+        },
+        {
+          "holeNumber": 14,
+          "par": 4,
+          "yardage": 467,
+          "handicap": 2,
+          "description": "Long par 4 with water hazard"
+        },
+        {
+          "holeNumber": 15,
+          "par": 4,
+          "yardage": 449,
+          "handicap": 10,
+          "description": "Strategic par 4 with bunkers"
+        },
+        {
+          "holeNumber": 16,
+          "par": 5,
+          "yardage": 523,
+          "handicap": 4,
+          "description": "Reachable par 5 with water"
+        },
+        {
+          "holeNumber": 17,
+          "par": 3,
+          "yardage": 137,
+          "handicap": 16,
+          "description": "Famous island green"
+        },
+        {
+          "holeNumber": 18,
+          "par": 4,
+          "yardage": 462,
+          "handicap": 18,
+          "description": "Challenging finishing hole with water"
+        }
+      ],
+      "rating": 4.6,
+      "price": 450
+    }
+  ],
+  "games": [
+    {
+      "id": "1",
+      "userId": 1,
+      "courseId": 1,
+      "date": "2024-01-20T10:00:00Z",
+      "totalScore": 85,
+      "par": 72,
+      "holes": [
+        {
+          "holeNumber": 1,
+          "par": 4,
+          "score": 5,
+          "putts": 2,
+          "fairwayHit": true,
+          "greenInRegulation": false
+        },
+        {
+          "holeNumber": 2,
+          "par": 4,
+          "score": 4,
+          "putts": 2,
+          "fairwayHit": true,
+          "greenInRegulation": true
+        }
+      ]
+    },
+    {
+      "id": "b2b3",
+      "userId": "1",
+      "courseId": 1,
+      "date": "2025-10-19T23:53:14.260Z",
+      "totalScore": 55,
+      "par": 72,
+      "holes": [
+        {
+          "holeNumber": 1,
+          "par": 4,
+          "score": 2
+        },
+        {
+          "holeNumber": 2,
+          "par": 4,
+          "score": 4
+        },
+        {
+          "holeNumber": 3,
+          "par": 4,
+          "score": 3
+        },
+        {
+          "holeNumber": 4,
+          "par": 4,
+          "score": 3
+        },
+        {
+          "holeNumber": 5,
+          "par": 3,
+          "score": 3
+        },
+        {
+          "holeNumber": 6,
+          "par": 5,
+          "score": 3
+        },
+        {
+          "holeNumber": 7,
+          "par": 3,
+          "score": 3
+        },
+        {
+          "holeNumber": 8,
+          "par": 4,
+          "score": 3
+        },
+        {
+          "holeNumber": 9,
+          "par": 4,
+          "score": 3
+        },
+        {
+          "holeNumber": 10,
+          "par": 4,
+          "score": 3
+        },
+        {
+          "holeNumber": 11,
+          "par": 4,
+          "score": 3
+        },
+        {
+          "holeNumber": 12,
+          "par": 3,
+          "score": 3
+        },
+        {
+          "holeNumber": 13,
+          "par": 4,
+          "score": 3
+        },
+        {
+          "holeNumber": 14,
+          "par": 5,
+          "score": 4
+        },
+        {
+          "holeNumber": 15,
+          "par": 4,
+          "score": 4
+        },
+        {
+          "holeNumber": 16,
+          "par": 4,
+          "score": 4
+        },
+        {
+          "holeNumber": 17,
+          "par": 3,
+          "score": 4
+        }
+      ]
+    }
+  ],
+  "userStats": [
+    {
+      "id": "1",
+      "userId": 1,
+      "averageScore": 87.5,
+      "bestScore": 82,
+      "worstScore": 95,
+      "totalRounds": 12,
+      "handicap": 15.2,
+      "averagePutts": 32.1,
+      "fairwaysHit": 0.65,
+      "greensInRegulation": 0.45
+    }
+  ]
+}

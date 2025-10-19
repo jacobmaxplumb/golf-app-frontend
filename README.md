@@ -1,50 +1,197 @@
-# Welcome to your Expo app 👋
+# Golf Tracker App
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+A comprehensive React Native golf application built with Expo that allows users to track their golf games, manage courses, and view detailed statistics.
 
-## Get started
+## Features
 
-1. Install dependencies
+### 🔐 Authentication
+- User registration and login
+- Secure authentication with context management
+- Persistent login sessions
 
+### 🏌️ Golf Course Management
+- Browse golf courses with detailed information
+- Location-based course sorting (finds nearest courses)
+- Search functionality to find courses by name or location
+- Course details including par, yardage, handicap, and ratings
+
+### 🎮 Game Tracking
+- Interactive stroke counter for each hole
+- Real-time score tracking
+- Over/under par calculations
+- Detailed scorecard view
+- Game completion with automatic saving
+
+### 📊 Statistics & History
+- Complete game history with filtering
+- Detailed statistics including:
+  - Average score
+  - Best/worst rounds
+  - Over/under par performance
+  - Performance breakdown (under par, at par, over par)
+- Game deletion functionality
+
+### 🎨 Modern UI/UX
+- Beautiful gradient designs
+- Intuitive navigation with tab bar
+- Responsive layouts
+- Smooth animations and transitions
+- Professional golf-themed color scheme
+
+## Tech Stack
+
+- **React Native** with Expo
+- **TypeScript** for type safety
+- **Expo Router** for navigation
+- **Linear Gradient** for beautiful UI
+- **Expo Location** for GPS functionality
+- **AsyncStorage** for data persistence
+- **JSON Server** for mock backend
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (v16 or higher)
+- npm or yarn
+- Expo CLI
+- iOS Simulator or Android Emulator (for testing)
+
+### Installation
+
+1. **Clone the repository**
+   ```bash
+   git clone <repository-url>
+   cd my-golf-app
+   ```
+
+2. **Install dependencies**
    ```bash
    npm install
    ```
 
-2. Start the app
-
+3. **Start the JSON Server (Backend)**
    ```bash
-   npx expo start
+   npm run server
+   ```
+   This will start the mock backend on `http://localhost:3001`
+
+4. **Start the Expo development server**
+   ```bash
+   npm start
    ```
 
-In the output, you'll find options to open the app in a
+5. **Run on your preferred platform**
+   - For iOS: Press `i` in the terminal or scan QR code with Expo Go app
+   - For Android: Press `a` in the terminal or scan QR code with Expo Go app
+   - For Web: Press `w` in the terminal
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Project Structure
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
-
-## Get a fresh project
-
-When you're ready, run:
-
-```bash
-npm run reset-project
+```
+my-golf-app/
+├── app/                    # Expo Router pages
+│   ├── (tabs)/            # Tab navigation screens
+│   │   ├── index.tsx      # Course selection
+│   │   ├── game.tsx       # Game interface
+│   │   ├── history.tsx    # Game history
+│   │   └── stats.tsx      # Statistics
+│   ├── login.tsx          # Login screen
+│   ├── register.tsx       # Registration screen
+│   └── index.tsx          # Splash screen
+├── contexts/               # React contexts
+│   └── AuthContext.tsx    # Authentication context
+├── components/            # Reusable components
+├── constants/            # App constants
+├── hooks/                # Custom hooks
+├── db.json               # Mock database
+└── package.json          # Dependencies
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## API Endpoints
 
-## Learn more
+The app uses JSON Server with the following endpoints:
 
-To learn more about developing your project with Expo, look at the following resources:
+- `GET /users` - Get all users
+- `POST /users` - Create new user
+- `GET /golfCourses` - Get all golf courses
+- `GET /golfCourses/:id` - Get specific course
+- `GET /games?userId=:id` - Get user's games
+- `POST /games` - Create new game
+- `DELETE /games/:id` - Delete game
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## Key Features Explained
 
-## Join the community
+### Course Selection
+- Uses device location to find nearby courses
+- Sorts courses by distance from user
+- Search functionality for course names and locations
+- Beautiful card-based UI with course details
 
-Join our community of developers creating universal apps.
+### Game Interface
+- Interactive stroke counter with +/- buttons
+- Real-time score calculation
+- Visual scorecard with color-coded scores
+- Automatic game completion detection
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+### Statistics
+- Comprehensive performance metrics
+- Visual breakdown of over/under par performance
+- Historical data analysis
+- Progress tracking capabilities
+
+## Customization
+
+### Adding New Golf Courses
+Edit `db.json` to add new courses with the following structure:
+```json
+{
+  "id": 5,
+  "name": "Course Name",
+  "location": {
+    "latitude": 40.7128,
+    "longitude": -74.0060,
+    "address": "Course Address"
+  },
+  "par": 72,
+  "rating": 4.5,
+  "price": 100,
+  "holes": [...]
+}
+```
+
+### Styling
+The app uses a consistent color scheme:
+- Primary: `#1e3c72` (Dark blue)
+- Secondary: `#2a5298` (Light blue)
+- Success: `#4CAF50` (Green)
+- Warning: `#FF9800` (Orange)
+- Error: `#F44336` (Red)
+
+## Future Enhancements
+
+- [ ] GPS tracking for shot distances
+- [ ] Photo capture for each hole
+- [ ] Social features (friend comparisons)
+- [ ] Tournament mode
+- [ ] Advanced statistics and charts
+- [ ] Course reviews and ratings
+- [ ] Weather integration
+- [ ] Handicap calculation
+- [ ] Push notifications for game reminders
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch
+3. Make your changes
+4. Test thoroughly
+5. Submit a pull request
+
+## License
+
+This project is licensed under the MIT License.
+
+## Support
+
+For support or questions, please open an issue in the repository.
